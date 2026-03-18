@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cyber Defense AI</string>
+    <string name="dashboard_title">Dashboard</string>
+    <string name="threats_title">Threats</string>
+    <string name="settings_title">Settings</string>
+    <string name="assets">Assets</string>
+    <string name="vulnerabilities">Vulnerabilities</string>
+    <string name="breach_probability">Breach Probability</string>
+    <string name="risk_score">Risk Score</string>
+    <string name="threat_level">Threat Level</string>
+    <string name="critical">Critical</string>
+    <string name="high">High</string>
+    <string name="medium">Medium</string>
+    <string name="low">Low</string>
+</resources>
